@@ -129,6 +129,34 @@ This project was developed collaboratively by a team of five members:
 
 ---
 
+## 📸 Project Screenshots
+
+Explore the Smart Café system through the following screenshots.
+
+### 🏠 Home Page
+![Home Page](Screenshots/Home.png)
+
+### 🔐 Login Page
+![Login Page](Screenshots/Login.png)
+
+### 🍽️ Menu Page
+![Menu Page](Screenshots/Menu.png)
+
+### 🛒 Shopping Cart
+![Shopping Cart](Screenshots/Cart.png)
+
+---
+
+## 🌐 Live Demo
+
+Try the Smart Café application:
+
+[Visit Smart Café](https://cafe-web-theta.vercel.app)
+
+## 💻 Source Code
+
+[View the Main GitHub Repository](https://github.com/TeamFym/CafeWeb)
+
 ## 📚 Project Documentation
 
 The project management files, presentation, and Jira screenshots are available in the `Project-Management` folder.
