@@ -1,38 +1,148 @@
 
-# ☕ Smart Café – Project Management
+# ☕ Smart Café
+### Full-Stack Café Ordering & Management System
 
-## 📌 About the Project
-Smart Café is a university Software Engineering project focused on developing a smart café system.
+<p align="center">
+  A Complete Software Engineering University Project
+</p>
 
-The project combines web development, business analysis, and project management practices.
+---
 
-## 🛠️ Project Components
+## 📌 About The Project
 
-- **Front-End:** User interface and website development.
-- **Back-End:** Server-side development and system functionality.
-- **Project Planning:** Project scheduling and planning using Microsoft Project.
-- **Task Management:** Task tracking and team collaboration using Jira.
-- **Presentation:** Project overview, business concept, and implementation details.
+Smart Café is a full-stack café ordering and management system developed as part of a university Software Engineering project.
 
-## 📂 Repository Contents
+The system is designed to improve the café experience by providing customers with an easy way to browse menus, place orders using table QR codes, track order status, and view their bills.
 
-| File | Description |
+It also provides dedicated dashboards for staff and administrators to manage orders, menu items, employees, and business operations.
+
+Our project combines web development, business analysis, software engineering principles, and project management practices.
+
+## 🌐 Main Website Repository
+
+The complete web application (Front-End and Back-End) is available here:
+
+🔗 **[Smart Café – CafeWeb](https://github.com/TeamFym/CafeWeb)**
+
+---
+
+## ✨ System Features
+
+### 👤 Customer Features
+- User Registration and Login.
+- Browse the café menu.
+- Scan table QR codes to access the ordering system.
+- Add products to the shopping cart.
+- Place orders.
+- View bills and receipts.
+- Track order status.
+- View order history.
+
+### 👨‍🍳 Staff Features
+- Live Order Management Board.
+- Monitor incoming customer orders.
+- Manage order processing.
+- Update order statuses.
+
+### 🛠️ Admin Features
+- Manage menu items and categories.
+- Manage staff accounts.
+- Generate and manage table QR codes.
+- Access business data and reports.
+- Export business information.
+
+---
+
+## 💻 Technologies Used
+
+### Front-End
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+
+### Back-End & Database
+- PostgreSQL
+- Drizzle ORM
+
+### Development & Deployment
+- Docker
+
+---
+
+## 📊 Project Planning & Management
+
+In addition to developing the web application, we applied project management practices to organize and manage the development process.
+
+### 📅 Microsoft Project
+Used for project planning and scheduling, including:
+- Project scheduling.
+- Task organization.
+- Timeline management.
+- Planning project activities.
+
+### 🔄 Jira
+Used for Agile project management and team collaboration, including:
+- Task creation and assignment.
+- Work distribution among team members.
+- Tracking task progress.
+- Organizing project activities.
+- Managing team workflow.
+
+---
+
+## 📁 Repository Contents
+
+This repository contains the project management materials and documentation.
+
+| File / Folder | Description |
 |---|---|
-| SmartCafe.mpp | Microsoft Project planning file |
-| Presentation.pptx | Project presentation |
-| Jira Screenshots | Screenshots of Jira boards and tasks |
+| `Project-Management/` | Project planning and documentation files |
+| `SmartCafe.mpp` | Microsoft Project planning file |
+| `Presentation.pptx` | Project presentation |
+| Jira Screenshots | Jira boards, tasks, and project tracking |
+| `README.md` | Project documentation |
+
+---
 
 ## 🎯 Project Objectives
 
 - Apply Software Engineering concepts in a practical project.
-- Understand project planning and scheduling.
-- Practice task management and team collaboration.
-- Gain experience in web development.
-
-## 👥 Team Project
-
-Developed collaboratively as part of a university Software Engineering course.
+- Develop a complete café ordering and management system.
+- Understand the Software Development Life Cycle (SDLC).
+- Gain practical experience in Front-End and Back-End development.
+- Practice project planning and scheduling.
+- Use professional project management tools.
+- Improve teamwork, communication, and collaboration skills.
 
 ---
 
-**Smart Café – Software Engineering Project**
+## 👥 Project Team
+
+This project was developed collaboratively by a team of five members:
+
+1. **Ahmed Nabil**
+2. **Abdelrahman Ayman**
+3. **Ali Ashraf**
+4. **Ziad Ali**
+5. **Omar Ahmed**
+
+---
+
+## 📚 Project Documentation
+
+The project management files, presentation, and Jira screenshots are available in the `Project-Management` folder.
+
+For the complete source code, visit:
+
+🔗 [Smart Café – Main Repository](https://github.com/TeamFym/CafeWeb)
+
+---
+
+<p align="center">
+  ☕ <b>Smart Café</b>
+  <br/>
+  Built with teamwork, planning, and collaboration.
+  <br/>
+  <i>Software Engineering Project</i>
+</p>
